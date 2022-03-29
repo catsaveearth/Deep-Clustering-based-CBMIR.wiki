@@ -11,7 +11,6 @@ CBMIR is Content-based-Medical-image-retrieval.
  * [2. My training](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/2.-My-training)
    * [Training model](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/2.-My-training#training-model)
    * [Result](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/2.-My-training#result)
-   * [Our Training-model](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/2.-My-training#our-training-model)
  * [3. How to testing](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/3.-How-to-testing)
    * [How to training](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/3.-How-to-testing#how-to-training)
  * [4. Explain files](https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki/4.-Explain-files)
